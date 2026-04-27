@@ -10,11 +10,9 @@ typedef struct s_cell {
 } t_cell;
 
 typedef struct SListImpl {
-
     t_cell * head;
     t_cell * tail;
     int size;
-
 } ListImpl;
 
 void print_implementation_type() {
